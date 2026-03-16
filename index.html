@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TechNova Company</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+
+
+nav{
+background:#0a2540;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+}
+
+nav h1{
+font-size:28px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-size:16px;
+}
+
+
+
+.hero{
+height:500px;
+background:url("https://images.unsplash.com/photo-1552664730-d307ca884978") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero h2{
+font-size:50px;
+background:rgba(0,0,0,0.5);
+padding:20px;
+}
+
+
+
+.services{
+padding:60px;
+text-align:center;
+background:#f4f4f4;
+}
+
+.services h2{
+margin-bottom:30px;
+}
+
+.service-box{
+display:flex;
+justify-content:center;
+gap:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+width:250px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+
+
+.slider{
+overflow:hidden;
+padding:40px;
+}
+
+.slide-track{
+display:flex;
+width:calc(300px * 10);
+animation:scroll 25s linear infinite;
+}
+
+.slide-track img{
+width:300px;
+height:180px;
+margin:10px;
+border-radius:10px;
+}
+
+@keyframes scroll{
+0%{transform:translateX(0);}
+100%{transform:translateX(-50%);}
+}
+
+
+
+.about{
+padding:60px;
+text-align:center;
+background:#f9f9f9;
+}
+
+.about p{
+width:70%;
+margin:auto;
+line-height:1.6;
+}
+
+
+
+.contact{
+padding:60px;
+text-align:center;
+}
+
+.contact input, .contact textarea{
+width:300px;
+padding:10px;
+margin:10px;
+border:1px solid #ccc;
+}
+
+.contact button{
+padding:10px 20px;
+background:#0a2540;
+color:white;
+border:none;
+}
+
+
+
+footer{
+background:#0a2540;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:20px;
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<nav>
+
+<h1>TechNova</h1>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</nav>
+
+
+
+<section class="hero">
+
+<h2>Innovative Solutions For Your Business</h2>
+
+</section>
+
+
+
+<section class="services">
+
+<h2>Our Services</h2>
+
+<div class="service-box">
+
+<div class="card">
+<h3>Web Development</h3>
+<p>We build modern and responsive websites for businesses.</p>
+</div>
+
+<div class="card">
+<h3>Software Solutions</h3>
+<p>Custom software designed to improve productivity.</p>
+</div>
+
+<div class="card">
+<h3>Cloud Services</h3>
+<p>Secure and scalable cloud infrastructure for companies.</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="slider">
+
+<div class="slide-track">
+
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978">
+<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+
+</div>
+
+</section>
+
+
+
+<section class="about">
+
+<h2>About Our Company</h2>
+
+<p>
+TechNova is a modern technology company focused on delivering innovative
+digital solutions. Our team of experts works closely with clients to build
+high-quality software, websites, and cloud solutions. We believe in creativity,
+innovation, and customer satisfaction to help businesses grow in the digital world.
+</p>
+
+</section>
+
+
+
+<section class="contact">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name"><br>
+
+<input type="email" placeholder="Your Email"><br>
+
+<textarea rows="4" placeholder="Your Message"></textarea><br>
+
+<button>Send Message</button>
+
+</form>
+
+</section>
+
+
+
+<footer>
+
+<p>© 2026 TechNova Company | All Rights Reserved</p>
+
+</footer>
+
+
+</body>
+</html>
